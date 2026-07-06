@@ -25,6 +25,7 @@ export const emailService = {
     const templateParams = {
       to_name: userName,
       to_email: userEmail,
+      email: userEmail,
       user_phone: userPhone,
       movie_name: movieName,
       showtime_info: formattedShowtime,

@@ -16,18 +16,11 @@ const Header = () => {
           </div>
         </a>
 
-        {/* Navigation Links */}
-        <nav className="hidden md:flex items-center gap-8">
-          <a href="#explore" className="text-sm font-semibold text-white hover:text-rose-500 transition-colors">Movies</a>
-          <a href="#explore" className="text-sm font-semibold text-slate-400 hover:text-white transition-colors">Showtimes</a>
-          <a href="#offers" className="text-sm font-semibold text-slate-400 hover:text-white transition-colors">Offers</a>
-          <a href="#help" className="text-sm font-semibold text-slate-400 hover:text-white transition-colors">Help</a>
-        </nav>
 
         {/* Action Button */}
         <div className="flex items-center gap-4">
           <a 
-            href="http://localhost:5174" 
+            href="http://localhost:5173/login" 
             target="_blank" 
             rel="noopener noreferrer"
             className="hidden sm:flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-slate-400 hover:text-white bg-zinc-900 border border-zinc-800 px-4 py-2.5 rounded-xl transition-all"

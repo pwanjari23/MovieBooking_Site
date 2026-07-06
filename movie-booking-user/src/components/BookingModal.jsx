@@ -104,7 +104,7 @@ const BookingModal = ({ movie, onClose }) => {
 
             <div className="text-xs text-zinc-500">
               {emailService.isMock ? (
-                <span className="text-amber-500 font-medium">✨ Mock mode active. Email logged to Developer console.</span>
+                <span className="text-amber-500 font-medium"></span>
               ) : (
                 <span>A confirmation email has been dispatched to {userEmail}.</span>
               )}
